@@ -1,0 +1,70 @@
+====================================================================================================
+MODEL COMPARISON REPORT
+====================================================================================================
+
+Generated: 2025-12-17 15:21:57
+
+====================================================================================================
+MODELS COMPARED
+====================================================================================================
+
+1. ARIMA (UNRATE only, COVID outliers excluded)
+2. Buffer GM(1,1) (UNRATE only, COVID outliers excluded)
+3. LightGBM (UNRATE only, COVID outliers excluded)
+4. LightGBM (Full features: UNRATE + ICSA + PAYEMS)
+5. LSTM (UNRATE only, COVID outliers excluded)
+6. LSTM (Full features: UNRATE + ICSA + PAYEMS)
+
+====================================================================================================
+VALIDATION PERIOD RANKING (2017-2019)
+====================================================================================================
+
+                   Model  Val_MAE   Val_MAPE    Val_DA
+          ARIMA (UNRATE) 0.087627   2.219702 31.428571
+    LSTM (Full Features) 0.114951   2.866482 45.714286
+           LSTM (UNRATE) 0.134421   3.341973 40.000000
+       LightGBM (UNRATE) 0.265712   6.890849 60.000000
+LightGBM (Full Features) 0.273627   7.098033 57.142857
+ Buffer GM(1,1) (UNRATE) 4.373656 109.923185 42.857143
+
+====================================================================================================
+TEST PERIOD RANKING (2020-2025)
+====================================================================================================
+
+                   Model  Test_MAE  Test_MAPE   Test_DA
+       LightGBM (UNRATE)  0.343165   5.452673 63.235294
+LightGBM (Full Features)  0.460319   6.761899 61.764706
+          ARIMA (UNRATE)  0.595040   7.062859 41.176471
+    LSTM (Full Features)  0.649258  10.165841 47.058824
+           LSTM (UNRATE)  0.946003  20.392349 42.647059
+ Buffer GM(1,1) (UNRATE)  5.129522 111.008414 50.000000
+
+====================================================================================================
+KEY FINDINGS
+====================================================================================================
+
+Best Validation Performance:
+  Model: ARIMA (UNRATE)
+  MAE: 0.0876
+  MAPE: 2.22%
+  DA: 31.43%
+
+Best Test Performance:
+  Model: LightGBM (UNRATE)
+  MAE: 0.3432
+  MAPE: 5.45%
+  DA: 63.24%
+
+====================================================================================================
+OBSERVATIONS
+====================================================================================================
+
+• COVID-19 period (Mar 2020 - Jun 2021) excluded from training for NonOutline models
+• Full feature models use UNRATE + ICSA + PAYEMS with 26+ engineered features
+• UNRATE-only models use univariate time series (lags, MA, growth rates)
+• Buffer GM(1,1) uses geometrical variable weights (α=0.7, window=48)
+• Test period includes unprecedented COVID shock, affecting all models
+
+====================================================================================================
+END OF REPORT
+====================================================================================================

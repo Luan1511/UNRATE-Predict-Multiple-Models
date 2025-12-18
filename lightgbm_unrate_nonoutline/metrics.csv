@@ -1,0 +1,2 @@
+model,covid_removal,val_mae,val_rmse,val_mape,val_da,test_mae,test_rmse,test_mape,test_da
+LightGBM_UNRATE_NonOutline,True,0.2657117549225587,0.3016724451656127,6.890849285793379,60.0,0.18814959429134048,0.25697155199875965,5.048975618857679,61.53846153846154

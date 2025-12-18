@@ -1,0 +1,86 @@
+================================================================================
+EXPLORATORY DATA ANALYSIS (EDA) SUMMARY REPORT
+================================================================================
+
+Generated: 2025-12-15 18:36:56
+
+================================================================================
+1. DATA OVERVIEW
+================================================================================
+
+UNRATE:
+  Total observations: 309
+  Date range: 2000-01-01 to 2025-09-01
+  Missing values: 0
+  Mean: 5.65
+  Std: 1.95
+  Min: 3.40
+  Max: 14.80
+
+PAYEMS:
+  Total observations: 309
+  Date range: 2000-01-01 to 2025-09-01
+  Missing values: 0
+  Mean: 140285.25
+  Std: 9043.24
+  Min: 129705.00
+  Max: 159626.00
+
+ICSA:
+  Total observations: 1354
+  Date range: 2000-01-01 to 2025-12-06
+  Missing values: 0
+  Mean: 370531.02
+  Std: 346528.19
+  Min: 189000.00
+  Max: 6137000.00
+
+================================================================================
+2. CORRELATION ANALYSIS (Monthly Data)
+================================================================================
+
+Pearson Correlation:
+  UNRATE vs ICSA: 0.548
+  UNRATE vs PAYEMS: -0.604
+  ICSA vs PAYEMS: -0.250
+
+================================================================================
+3. STATIONARITY TEST (ADF)
+================================================================================
+
+UNRATE:
+  ADF Statistic: -2.9751
+  p-value: 0.0373
+  Stationary: Yes
+
+PAYEMS:
+  ADF Statistic: -0.1974
+  p-value: 0.9388
+  Stationary: No
+
+ICSA:
+  ADF Statistic: -5.2326
+  p-value: 0.0000
+  Stationary: Yes
+
+================================================================================
+4. KEY FINDINGS
+================================================================================
+
+• Time Series Patterns:
+  - UNRATE shows clear business cycle patterns
+  - Significant spike during COVID-19 (2020)
+  - PAYEMS has long-term upward trend
+  - ICSA is highly volatile with seasonal patterns
+
+• Relationships:
+  - ICSA positively correlated with UNRATE (leading indicator)
+  - PAYEMS negatively correlated with UNRATE (inverse relationship)
+
+• Distribution:
+  - All series show some non-normality
+  - ICSA has right skew due to COVID spike
+
+================================================================================
+END OF REPORT
+================================================================================

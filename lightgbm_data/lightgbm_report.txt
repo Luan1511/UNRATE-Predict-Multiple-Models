@@ -1,0 +1,60 @@
+================================================================================
+LIGHTGBM MODEL REPORT
+================================================================================
+
+Generated: 2025-12-17 15:21:44
+
+================================================================================
+MODEL SPECIFICATION
+================================================================================
+
+LightGBM - Gradient Boosting Decision Tree
+  Multivariate nowcasting model
+  Features: UNRATE lags, ICSA (claims), PAYEMS (employment)
+
+Model Parameters:
+  Number of trees: 200
+  Number of features: 7
+
+================================================================================
+TOP 10 IMPORTANT FEATURES
+================================================================================
+  2. UNRATE_ma3: 2421.97
+  3. UNRATE_lag1: 1476.50
+  1. PAYEMS: 218.98
+  6. ICSA_ma3: 25.19
+  4. UNRATE_lag3: 17.49
+  7. ICSA_lag1: 9.57
+  5. UNRATE_growth: 9.42
+
+================================================================================
+VALIDATION SET PERFORMANCE (2017-2019)
+================================================================================
+
+MAE (Mean Absolute Error): 0.2736
+RMSE (Root Mean Squared Error): 0.3033
+MAPE (Mean Absolute % Error): 7.10%
+DA (Directional Accuracy): 57.14%
+
+================================================================================
+TEST SET PERFORMANCE (2020-2025)
+================================================================================
+
+MAE (Mean Absolute Error): 0.1748
+RMSE (Root Mean Squared Error): 0.2043
+MAPE (Mean Absolute % Error): 4.62%
+DA (Directional Accuracy): 65.38%
+
+================================================================================
+INTERPRETATION
+================================================================================
+
+• LightGBM uses ICSA and PAYEMS as leading indicators
+• Rolling forecast: Re-trains every 6 months with new data
+• Captures non-linear relationships between variables
+• Test period includes COVID-19 stress test
+• Should outperform univariate ARIMA baseline
+
+================================================================================
+END OF REPORT
+================================================================================

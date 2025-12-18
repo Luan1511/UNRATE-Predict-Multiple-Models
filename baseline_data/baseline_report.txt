@@ -1,0 +1,50 @@
+================================================================================
+ARIMA BASELINE REPORT
+================================================================================
+
+Generated: 2025-12-16 14:07:40
+
+================================================================================
+MODEL SPECIFICATION
+================================================================================
+
+Model: ARIMA(0, 2, 2)
+  p (AR order): 0
+  d (Differencing): 2
+  q (MA order): 2
+
+Information Criteria:
+  AIC: -233.83
+  BIC: -223.41
+
+================================================================================
+VALIDATION SET PERFORMANCE (2017-2019)
+================================================================================
+
+MAE (Mean Absolute Error): 0.0876
+RMSE (Root Mean Squared Error): 0.1042
+MAPE (Mean Absolute % Error): 2.22%
+DA (Directional Accuracy): 31.43%
+
+================================================================================
+TEST SET PERFORMANCE (2020-2025)
+================================================================================
+
+MAE (Mean Absolute Error): 0.5058
+RMSE (Root Mean Squared Error): 1.6304
+MAPE (Mean Absolute % Error): 6.00%
+DA (Directional Accuracy): 44.12%
+
+================================================================================
+INTERPRETATION
+================================================================================
+
+• This ARIMA model serves as the baseline for comparison
+• Test period (2020-2025) includes COVID-19 shock
+• Higher test errors expected due to unprecedented volatility
+• Directional Accuracy indicates trend prediction capability
+• Multivariate models (LightGBM, LSTM) should outperform this baseline
+
+================================================================================
+END OF REPORT
+================================================================================

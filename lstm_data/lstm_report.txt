@@ -1,0 +1,51 @@
+================================================================================
+LSTM MODEL REPORT
+================================================================================
+
+Generated: 2025-12-17 14:43:53
+
+================================================================================
+MODEL SPECIFICATION
+================================================================================
+
+LSTM - Long Short-Term Memory Neural Network
+  Deep learning approach for time series forecasting
+  Features: UNRATE, ICSA (claims), PAYEMS (employment)
+
+Model Parameters:
+  Lookback window: 12 months
+  LSTM units: 50
+  Training epochs: 26
+  Architecture: 2 LSTM layers with Dropout(0.2)
+
+================================================================================
+VALIDATION SET PERFORMANCE (2017-2019)
+================================================================================
+
+MAE (Mean Absolute Error): 0.1150
+RMSE (Root Mean Squared Error): 0.1448
+MAPE (Mean Absolute % Error): 2.87%
+DA (Directional Accuracy): 45.71%
+
+================================================================================
+TEST SET PERFORMANCE (2020-2025)
+================================================================================
+
+MAE (Mean Absolute Error): 0.2442
+RMSE (Root Mean Squared Error): 0.4630
+MAPE (Mean Absolute % Error): 5.83%
+DA (Directional Accuracy): 48.08%
+
+================================================================================
+INTERPRETATION
+================================================================================
+
+• LSTM captures long-term dependencies in time series
+• Uses sequences of past 12 months to predict next month
+• Rolling forecast: Re-trains every 6 months with new data
+• MinMaxScaler applied for neural network stability
+• Test period includes COVID-19 stress test
+
+================================================================================
+END OF REPORT
+================================================================================

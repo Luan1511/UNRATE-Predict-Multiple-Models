@@ -1,0 +1,25 @@
+BUFFER GM(1,1) NOWCASTING REPORT
+============================================================
+Method: Buffer GM(1,1) with Geometrical Variable Weights
+Alpha Parameter: 0.7
+Window Size: 48
+Auto-tuned: True
+Preprocessing: MA(6) Smoothing
+
+Key Features:
+  - Geometrical weights: w_k = α^(n-k)
+  - Buffered sequence reduces distortion
+  - Handles non-monotonic data better
+------------------------------
+Validation (2017-2019):
+  MAE : 0.0534
+  RMSE: 0.0733
+  MAPE: 1.29%
+  DA  : 82.86%
+------------------------------
+Test (2020-2025):
+  MAE : 1.2257
+  RMSE: 1.7199
+  MAPE: 23.95%
+  DA  : 58.82%
+============================================================

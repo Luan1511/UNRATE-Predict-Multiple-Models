@@ -1,0 +1,76 @@
+================================================================================
+MODEL EXPLAINABILITY REPORT - SHAP ANALYSIS
+================================================================================
+
+Generated: 2025-12-17 15:22:57
+
+================================================================================
+WHAT IS SHAP?
+================================================================================
+
+SHAP (SHapley Additive exPlanations):
+  - Unified approach to explain model predictions
+  - Based on Shapley values from game theory
+  - Shows how each feature contributes to prediction
+  - Works for any machine learning model
+
+================================================================================
+TOP 20 FEATURES BY SHAP IMPORTANCE
+================================================================================
+
+(Mean |SHAP Value| = Average Impact on Model Output)
+  2. UNRATE_ma3: 1.190383
+  3. UNRATE_lag1: 0.237129
+  1. PAYEMS: 0.115888
+  6. ICSA_ma3: 0.077176
+  4. UNRATE_lag3: 0.061889
+  5. UNRATE_growth: 0.052795
+  7. ICSA_lag1: 0.029886
+
+================================================================================
+INTERPRETATION GUIDE
+================================================================================
+
+1. SHAP Summary Plot:
+   - X-axis: SHAP value (impact on prediction)
+   - Y-axis: Features ranked by importance
+   - Color: Feature value (red=high, blue=low)
+   - Dot distribution shows impact variability
+
+2. SHAP Dependence Plots:
+   - X-axis: Feature value
+   - Y-axis: SHAP value for that feature
+   - Shows relationship between feature and prediction
+   - Color: Interaction with another feature
+
+3. SHAP Waterfall Plots:
+   - Shows step-by-step contribution of each feature
+   - Starts from base value (expected output)
+   - Each bar shows feature's push (positive/negative)
+   - Ends at final prediction
+
+4. SHAP Bar Plot:
+   - Simple ranking of feature importance
+   - Based on mean absolute SHAP values
+   - Higher = more important on average
+
+================================================================================
+KEY INSIGHTS
+================================================================================
+
+Top 5 Most Important Features:
+  1. UNRATE_ma3
+  2. UNRATE_lag1
+  3. PAYEMS
+  4. ICSA_ma3
+  5. UNRATE_lag3
+
+• These features have the strongest impact on UNRATE predictions
+• SHAP values explain both magnitude and direction of impact
+• Red dots in summary plot = high feature values
+• Blue dots in summary plot = low feature values
+• Dependence plots reveal non-linear relationships
+
+================================================================================
+END OF REPORT
+================================================================================
