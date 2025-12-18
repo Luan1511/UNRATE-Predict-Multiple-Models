@@ -1,0 +1,15 @@
+- 01:   Fetch data từ FRED
+- 01b:  Chuẩn hóa tháng cho ICSA
+- 02:   Visualize EDA để phân tích data
+- 03:   Xử lý data cơ bản, thêm các đặc trưng
+- 04:   Huấn luyện baseline model ARIMA
+- 04b:  Huấn luyện baseline model ARIMA có khử outline COVID 19
+- 05:   Huấn luyện Buffer GM (1,1)
+- 05b:  Huấn luyện Buffer GM (1,1) có khử outline COVID 19
+- 06:   Huấn luyện LightGBM với các đặc trưng phi tuyến + đặc trưng lag, ma
+- 06b:  Huấn luyện Buffer LightGBM chỉ dùng UNRATE và có khử outline COVID 19
+- 07:   Huấn luyện LSTM trên UNRATE, ICSA, PAYEMS
+- 07b:  Huấn luyện LSTM chỉ dùng UNRATE và có khử outline COVID 19
+- 08:   Dùng SHAP trên LightGBM để sinh thông số giải thích
+- 08b:  Dùng SHAP trên LSTM để sinh thông số giải thích
+- 09:   So sánh các model
